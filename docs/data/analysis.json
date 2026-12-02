@@ -1,81 +1,78 @@
 {
-  "generated_at": "2026-12-01T23:38:05+07:00",
+  "generated_at": "2026-12-02T21:05:00+07:00",
   "primary": "S50Z26",
   "by_series": {
     "S50Z26": {
       "symbol": "S50Z26",
       "series_label": "Dec '26 (Z)",
-      "trading_date": "2026-12-01",
-      "dte": 28,
-      "spot_anchor": 998.2,
+      "trading_date": "2026-12-02",
+      "dte": 27,
+      "spot_anchor": 995.4,
       "regime": {
         "gamma_posture": "short",
-        "zone": "Unwind",
+        "zone": "Squeeze",
         "iv_state": "compressed",
-        "skew": "mildly put-rich at 25d (+0.48), steeper in the tail (+1.85 at 10d)",
-        "label": "Short-gamma load discharging 65% in one session as both sides close into an IV crush",
+        "skew": "call-side rich at 25-delta (-1.28), put-rich only in the 10-delta tail (+1.49)",
+        "label": "Short dealer gamma into compressed 12.31% IV, with a live 1020-1030 call wall capping a 995-1010 acceleration pocket",
         "evidence": [
-          "-4,731 baht/pt net GEX, 65% less short than the -13,421 of one session ago and 70% off the -15,783 of 2026-11-25; every strike from 920 to 1000 is still net-negative with the cumulative trough (-11,303) parked on the 1000 ATM, 1.8 pts above spot 998.2 - cumulative GEX never crosses zero, so 1010 is only the per-strike boundary where call gamma starts to dominate.",
-          "-1,889 contracts of combined OI in one session (calls -807, puts -1,082) while the future rallied +31.4 pts off Friday's 966.8 - both sides closing rather than rolling, which is the Unwind signature, not a new burden being parked.",
-          "13.14% ATM IV is a 5-session low, -1.25 on the session and -1.90 off the 15.04 peak of 2026-11-27 - the fear premium that powered the squeeze has been crushed out.",
-          "2,787 call OI at the 1100 wall traded just 2 contracts today with spot 101.8 pts away - stale structural, fails Vol2Vol; the live near-money stack is 1010/1020/1030 (1,657/1,536/1,578) where today's 141/189/217 volume arrived on OI falling -199/-14/-93, i.e. closing flow."
+          "-6,002 baht/point of net dealer gamma across the whole chain and -2,798 within 20 points of the 995.4 anchor; cumulative net GEX never crosses zero at any listed strike (-280 at 920 to -6,002 at 1150), so dealers are short gamma everywhere and hedge with the move rather than against it. The 1010 flip is the per-strike sign change (-1,564 at 1000 to +2,049 at 1010), where local hedging turns from amplifying to dampening.",
+          "1020 calls traded 881 contracts today and added +495 OI to 2,031, while 1030 added +444 on 529 volume: 1,410 contracts of live call-side flow 2.5% above spot. Volume entering, OI building, price near the strike and IV 13.72% above the 12.31% ATM - this wall passes the Vol2Vol filter.",
+          "960 put wall has bled -792 OI (-24.7%) over 5 sessions to 2,414 on only 150 volume today. The downside brake built during the 11/26-11/28 flush is being monetised, leaving the 990-960 pocket (net GEX -1,156 to -3,228) thinly defended.",
+          "12.31% ATM IV is the lowest of the last 8 sessions and -2.73 vol points off the 15.04% peak of 11/27, pricing a 7.72-point daily move with 27 days to run - cheap optionality sitting on top of negative dealer gamma."
         ]
       },
       "breadth": {
-        "pc_oi_ratio": 0.82,
-        "pc_vol_ratio": 0.99,
-        "max_pain": 1020,
+        "pc_oi_ratio": 0.8,
+        "pc_vol_ratio": 0.52,
+        "max_pain": 1010,
         "call_wall": 1100,
-        "near_call_wall": 1010,
+        "near_call_wall": 1020,
         "put_wall": 960,
         "near_put_wall": 960,
         "gamma_flip": 1010,
-        "one_sigma_move": 8.26,
-        "iv_atm": 13.14,
-        "iv_skew_25d": 0.48
+        "one_sigma_move": 7.72,
+        "iv_atm": 12.31,
+        "iv_skew_25d": -1.28
       },
-      "today_summary": "998.2 on the Dec future, -7.9 intraday, after a +31.4-pt two-session recovery off Friday's 966.8 low. Net dealer gamma has collapsed to -4,731 baht/pt from -13,421 one session ago - still short, but 65% discharged, with the short-gamma trough of -11,303 sitting on the 1000 ATM just 1.8 pts above spot. Call OI -807 and put OI -1,082 alongside a -1.25 drop in ATM IV to 13.14% make this a two-sided unwind: the force that carried price from 1026.2 down to 966.8 is being closed out, not reloaded. Max pain 1020 is 21.8 pts (2.6 one-sigma days) above spot, back up from the 1010 print of 2026-11-28.",
+      "today_summary": "995.4 on the front future, -5.3 on the day, sits 14.6 points below the 1010 max pain and below the 1010 per-strike gamma flip, so dealer hedging amplifies moves in both directions from here. Net GEX of -6,002 baht/point is still short gamma but 69% smaller than the -19,290 extreme of 11/27, as the late-November protection complex rolls off. Today's flow ran 2,745 call contracts against 1,438 puts (P/C volume 0.52), concentrated in a 1020-1030 call cluster that took on +939 OI in one session. 12.31% ATM IV is an 8-session low and prices only a 7.72-point daily range.",
       "what_changed": [
-        "Net GEX +8,690 in one session, -13,421 to -4,731 baht/pt - the fastest short-gamma discharge in the 8-session record, though the sign has still not turned positive.",
-        "ATM IV -1.25 to 13.14%, a 5-session low and -1.90 from the 15.04 peak of 2026-11-27 - crush, not expansion.",
-        "Open interest -1,889 combined (calls -807, puts -1,082), the first two-sided contraction of the window after a +4,364 build over 2026-11-25 to 11-28.",
-        "Max pain back to 1020 from 1010, while the 25d call band lifted 1010 to 1020 and the 10d call band 1030 to 1040 - upside room re-opened, put bands unchanged at 970/950."
+        "25-delta skew flipped -1.76 vol points in a single session, from +0.48 to -1.28: the 1020 call now marks 13.72% IV against 12.44% on the 970 put, while the 10-delta tail stays put-rich at +1.49. Near-money upside is being bid; insurance demand has retreated to the far strikes.",
+        "Near-money call wall migrated up a strike, from 1010 (1,657 OI) to 1020 (2,031 OI), on 881 contracts of volume versus 141 the prior session.",
+        "Max pain slid 1020 to 1010 as 1020-strike put OI shed -408 over 5 sessions while 1010 and 1020 call OI added +1,480 combined.",
+        "ATM IV compressed -0.83 points day over day to 12.31% even as the future fell -5.3 - a down session with no volatility bid, which reads as premium supply rather than fear."
       ],
-      "five_day_thesis": "Five sessions ago (2026-11-25) the future sat at 991.1 with net GEX -15,783 and IV 13.62; price then broke to 966.8 by 11-27 as GEX deepened to -19,290 and IV expanded to 15.04 - textbook short-gamma amplification into the 960 put wall. That entire move has now reversed: +31.4 pts off the low to 998.2, net GEX 70% discharged to -4,731, and IV crushed to 13.14, below where the window began. No wall migrated - the put wall has held 960 and the call wall 1100 for all eight sessions on record - but the density behind them thinned: the 960 put shed -858 contracts over five sessions and -93 today, and the 920/930 puts freshly parked on 11-27 (1,393 and 1,468 OI) drew only +25 and -56 today. Max pain never left the 1010-1020 pair while spot travelled a 31-pt round trip, so the max-pain-failure read of 11-27 resolved by price returning to the structure rather than the structure moving to price. Window caveat: 2026-11-24 carries null future/IV fields and there is no 2026-11-30 scrape, leaving 7 usable sessions, and today's 13:32 snapshot is a partial session (1,147/1,139 volume vs 3,062/4,361 yesterday).",
+      "five_day_thesis": "The last 5 sessions were a V, not a trend: 991.1 on 11/25, a -24.3 point flush to 966.8 on 11/27, then +28.6 back to 998.2 on 12/01 and 995.4 today, a net +4.3. Short dealer gamma collapsed 69% through that round trip, from -19,290 baht/point at the 11/27 low to -6,002 today, with ATM GEX improving from -12,464 to -2,798 - the amplifier is still negative but materially weaker. ATM IV compressed -2.73 points from 15.04% to 12.31% and the 960 put wall gave up -792 OI (-24.7%), so protection bought into the flush is being unwound, even though the 920-930 strikes carry 2,962 puts accumulated when the grid was extended downward during the drawdown. Call OI grew +3,673 (+16.6%) against +1,640 (+8.6%) on puts, dragging P/C OI from 0.857 to 0.799 and pulling max pain down from 1020 to 1010. No GEX sign flip occurred in the window - this series has been short gamma for all 8 sessions on record, which is why each leg of the V travelled further than 12.31% IV would imply.",
       "strategies": [
         {
-          "name": "No new structure - stand aside while OI contracts (Unwind zone)",
-          "dir_axis": "reduce / stand aside",
-          "vol_axis": "flat",
-          "rationale": "-1,889 combined OI and a -1.25 IV drop in one session mean the prior short-gamma force is being closed, and the Unwind zone calls for flagging a fading force rather than opening into it - OI is a burden map, and the burden is leaving the board.",
-          "example_legs": [
-            "no new premium on either side until OI rebuilds",
-            "existing 960-1000 put structures: the -31.4-pt reversal has already worked against them"
-          ],
-          "defined_risk": "0 points of new risk - no new structure. Max loss on anything already open is whatever that position's defined risk already is.",
-          "invalidation": "A session that rebuilds OI by more than +1,000 contracts on either side, or net GEX turning positive, ends the unwind read."
-        },
-        {
-          "name": "Put debit spread 990/960",
-          "dir_axis": "bearish",
+          "name": "Long strangle 1020 call / 970 put",
+          "dir_axis": "neutral",
           "vol_axis": "long",
-          "rationale": "Spot 998.2 sits 1.8 pts under the 1000 ATM where the -11,303 cumulative GEX trough is parked, and every strike from 1000 down to 920 is net-negative gamma, so a break below 990 is amplified toward the 960 put wall (2,348 OI, -2,674 net GEX, the most negative single strike on the board) - and at 13.14% ATM IV, a 5-session low, the long leg is bought near the window's cheapest vol.",
-          "example_legs": ["+1 990 put", "-1 960 put"],
-          "defined_risk": "Max loss = net debit, about 7.80 pts (990 put ask 11.40 - 960 put bid 3.60); max gain 30 - 7.80 = 22.20 pts.",
-          "invalidation": "A daily close above 1010 - 1.43 one-sigma days away - puts the chain into call-gamma dominance and kills the amplification premise."
+          "rationale": "Short gamma across every strike with direction genuinely unresolved (future -5.3 today but +4.3 over 5 sessions, call flow dominant yet spot below max pain) and 12.31% ATM IV at an 8-session low is the matrix's cheap-IV, direction-unclear cell; dealers amplifying both tails is exactly the condition under which realised exceeds implied.",
+          "example_legs": ["+1 1020 call", "+1 970 put"],
+          "defined_risk": "Max loss = 10.4 points of premium paid (5.2 + 5.2), or 2,080 baht per contract at 200 baht/point; full loss if the future expires between 970 and 1020.",
+          "invalidation": "Breakevens 1030.4 and 959.6 are 35.0 and 35.8 points away, against an 18-trading-day 1-sigma of 32.8 points - the structure needs slightly more than a 1-sigma move to clear. ATM IV re-expanding above 13.5% without the future moving removes the cheap-IV premise."
         },
         {
-          "name": "Call credit spread 1030/1050",
-          "dir_axis": "neutral-bearish",
-          "vol_axis": "short",
-          "rationale": "1030 sits 10 pts above max pain 1020 and 31.8 pts (3.8 one-sigma days) above spot, carries 1,578 call OI whose 217-lot volume today came with OI falling -93 (closing, not building), and above the 1010 boundary call gamma dominates so dealer hedging dampens rather than chases - but 13.14% IV pays a thin credit, so this is the small-size, lower-conviction leg under the negative-skew warning on short vol.",
-          "example_legs": ["-1 1030 call", "+1 1050 call"],
-          "defined_risk": "Max loss = 20 - net credit = about 17.50 pts (1030 call bid 3.70 - 1050 call ask 1.20 = 2.50 credit).",
-          "invalidation": "A daily close above 1030, or net GEX turning positive while price holds above 1010."
+          "name": "Call debit spread 1000 / 1020",
+          "dir_axis": "bullish",
+          "vol_axis": "long",
+          "rationale": "Net GEX of -1,564 at 1000 means a push through the ATM forces dealers to buy into the move toward the 1010 flip, but the live 1020-1030 cluster (4,053 OI, +939 added today) is where that hedging dampens - so the upside is expressed as a capped spread rather than an open-ended call.",
+          "example_legs": ["+1 1000 call", "-1 1020 call"],
+          "defined_risk": "Max loss = 6.6 points net debit (11.8 - 5.2), 1,320 baht per contract; max gain 13.4 points above 1020; breakeven 1006.6.",
+          "invalidation": "A close back below 990 puts spot in the -1,156 to -3,228 GEX pocket and reverses the hedging flow; the 1020 wall holding on rising volume caps the structure at its short strike."
+        },
+        {
+          "name": "Put debit spread 990 / 960",
+          "dir_axis": "bearish-hedge",
+          "vol_axis": "long",
+          "rationale": "The 960 put wall is 24.7% thinner than 5 sessions ago on 150 volume, so the structural brake under the market has weakened while net GEX stays deeply negative from 990 (-1,156) down to 960 (-3,228) - cheap defined-risk downside at an 8-session IV low, and the correct hedge against the call-rich 25-delta skew being a crowded read.",
+          "example_legs": ["+1 990 put", "-1 960 put"],
+          "defined_risk": "Max loss = 7.8 points net debit (11.5 - 3.7), 1,560 baht per contract; max gain 22.2 points below 960; breakeven 982.2.",
+          "invalidation": "The future reclaiming 1010 with 960-strike put OI rebuilding above 2,800 would mean the downside pocket has been re-hedged and the thesis is gone."
         }
       ],
-      "prediction": "990-1020 is the base-case range into the back half of the week: at -4,731 baht/pt the amplification that drove the 11-26/27 break has largely drained, the 1,657/1,536/1,578 call OI stack at 1010/1020/1030 caps advances, and max pain 1020 removes the downward pull that was absent on 11-27. A close above 1010 (1.43 one-sigma days away) shifts the chain into call-gamma dominance and opens max pain 1020 as the next magnet; a close below 990 (0.99 of a one-sigma day away) re-enters the -1,673 to -2,674 net-GEX pocket between 1000 and 960 and re-arms the squeeze toward the 960 put wall. The range read is invalidated by a daily close outside 990/1010 on expanding IV and rebuilding OI.",
-      "risk_note": "Educational analysis only - not trade advice, and no execution is recommended. SET50 options are cash-settled on the SET50 index with no physical share delivery, so the dealer-hedging mechanics behind pinning are structurally weaker here than for share-settled single stocks: treat max pain 1020 and the 960/1010 levels as tendencies, not guarantees, and macro or news flow can override the option structure outright. Defined-risk is not risk-free - the 7.80-pt debit and the 17.50-pt capped loss above are real and can be lost in full. Data caveats: today's snapshot is a partial session scraped 13:32 +07:00, 2026-11-24 carries null future/IV fields, and no 2026-11-30 scrape exists, so the 5-day deltas rest on 7 usable sessions."
+      "prediction": "995-1010 is the acceleration pocket: net GEX is -1,564 at 1000 and -1,156 at 990, so a push through 1000 should extend quickly toward the 1010 flip and then stall into the 1020-1030 call cluster, where 4,053 OI and today's +939 build cap it. The downside is symmetric and currently less defended - a break of 990 runs into -3,228 at 960 against a put wall 24.7% thinner than 5 sessions ago. Invalidation: ATM IV holding above 13.5% with the future contained inside 990-1005 for three sessions would mean dealers have rebuilt long gamma and the squeeze pocket has closed.",
+      "risk_note": "Educational analysis only - not trade advice, and no execution is implied. SET50 options are cash-settled on the SET50 index with no physical delivery, so the 1010 max pain and the 1020 call wall are tendencies rather than magnets with a delivery mechanism behind them; pinning is structurally weaker here than for share-settled single stocks, and macro or news flow can override the option structure outright. Defined risk is not risk-free - the 10.4-point strangle debit, 6.6-point call-spread debit and 7.8-point put-spread debit are each full-loss outcomes that do happen. Two data caveats: the 1100 call wall (2,787 OI, 0 volume today) and the 1120-1150 call rows are stale structural OI carrying no live hedging signal, and the 6.75% IV printed on the 1020 put is a deep-ITM quote artifact, not a real volatility mark."
     }
   }
 }
