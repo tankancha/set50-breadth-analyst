@@ -1,0 +1,680 @@
+{
+  "scraped_at": "2026-12-10T13:08:01+07:00",
+  "trading_date": "2026-12-10",
+  "symbol": "S50Z26",
+  "series_label": "2026-12 (Z)",
+  "quarter_code": "Z",
+  "dte": 19,
+  "last_trading_date": "2026-12-29",
+  "future_last": 994.5,
+  "future_chg": -6.1,
+  "underlying_index": null,
+  "atm_strike": 990.0,
+  "iv_atm": 12.6093,
+  "totals": {
+    "call_oi": 25943.0,
+    "put_oi": 22390.0,
+    "call_vol": 1896.0,
+    "put_vol": 1626.0,
+    "pc_oi_ratio": 0.863,
+    "pc_vol_ratio": 0.8576
+  },
+  "max_pain": 1010.0,
+  "delta_bands": {
+    "call_25d": 1010.0,
+    "call_10d": 1030.0,
+    "put_25d": 970.0,
+    "put_10d": 950.0
+  },
+  "one_sigma_move": 7.9,
+  "chain": [
+    {
+      "strike": 920.0,
+      "call": {
+        "oi": null,
+        "vol": null,
+        "last": null,
+        "bid": 64.9,
+        "ask": 83.0,
+        "iv": 10.2043,
+        "delta": 0.9918,
+        "gamma": 0.0006,
+        "vega": 0.0373,
+        "theta": 0.0912
+      },
+      "put": {
+        "oi": 1837.0,
+        "vol": 4.0,
+        "last": 0.5,
+        "bid": 0.4,
+        "ask": 0.5,
+        "iv": 16.9553,
+        "delta": -0.0056,
+        "gamma": 0.0006,
+        "vega": 0.0373,
+        "theta": -0.0121
+      }
+    },
+    {
+      "strike": 930.0,
+      "call": {
+        "oi": null,
+        "vol": null,
+        "last": null,
+        "bid": 55.3,
+        "ask": 73.4,
+        "iv": 11.6035,
+        "delta": 0.982,
+        "gamma": 0.0014,
+        "vega": 0.0899,
+        "theta": 0.0737
+      },
+      "put": {
+        "oi": 1878.0,
+        "vol": 2.0,
+        "last": 0.9,
+        "bid": 0.6,
+        "ask": 0.9,
+        "iv": 16.6666,
+        "delta": -0.0154,
+        "gamma": 0.0014,
+        "vega": 0.0899,
+        "theta": -0.0292
+      }
+    },
+    {
+      "strike": 940.0,
+      "call": {
+        "oi": 80.0,
+        "vol": null,
+        "last": null,
+        "bid": 53.3,
+        "ask": 59.8,
+        "iv": 10.819,
+        "delta": 0.9606,
+        "gamma": 0.0028,
+        "vega": 0.1868,
+        "theta": 0.0414
+      },
+      "put": {
+        "oi": 1468.0,
+        "vol": 104.0,
+        "last": 1.1,
+        "bid": 1.0,
+        "ask": 1.1,
+        "iv": 15.02,
+        "delta": -0.0368,
+        "gamma": 0.0028,
+        "vega": 0.1868,
+        "theta": -0.0613
+      }
+    },
+    {
+      "strike": 950.0,
+      "call": {
+        "oi": 65.0,
+        "vol": null,
+        "last": null,
+        "bid": 43.8,
+        "ask": 49.6,
+        "iv": 10.9106,
+        "delta": 0.9199,
+        "gamma": 0.0051,
+        "vega": 0.3365,
+        "theta": -0.0091
+      },
+      "put": {
+        "oi": 2023.0,
+        "vol": 179.0,
+        "last": 1.7,
+        "bid": 1.7,
+        "ask": 1.8,
+        "iv": 14.1244,
+        "delta": -0.0775,
+        "gamma": 0.0051,
+        "vega": 0.3365,
+        "theta": -0.1115
+      }
+    },
+    {
+      "strike": 960.0,
+      "call": {
+        "oi": 172.0,
+        "vol": null,
+        "last": null,
+        "bid": 34.6,
+        "ask": 42.6,
+        "iv": 10.9699,
+        "delta": 0.8527,
+        "gamma": 0.008,
+        "vega": 0.5277,
+        "theta": -0.0751
+      },
+      "put": {
+        "oi": 2522.0,
+        "vol": 123.0,
+        "last": 2.7,
+        "bid": 2.5,
+        "ask": 2.6,
+        "iv": 13.3162,
+        "delta": -0.1447,
+        "gamma": 0.008,
+        "vega": 0.5277,
+        "theta": -0.1772
+      }
+    },
+    {
+      "strike": 970.0,
+      "call": {
+        "oi": 344.0,
+        "vol": 20.0,
+        "last": 26.5,
+        "bid": 27.7,
+        "ask": 29.2,
+        "iv": 16.2844,
+        "delta": 0.7556,
+        "gamma": 0.0109,
+        "vega": 0.7235,
+        "theta": -0.1455
+      },
+      "put": {
+        "oi": 1585.0,
+        "vol": 207.0,
+        "last": 4.1,
+        "bid": 4.0,
+        "ask": 4.2,
+        "iv": 12.2606,
+        "delta": -0.2418,
+        "gamma": 0.0109,
+        "vega": 0.7235,
+        "theta": -0.2473
+      }
+    },
+    {
+      "strike": 980.0,
+      "call": {
+        "oi": 888.0,
+        "vol": 105.0,
+        "last": 19.8,
+        "bid": 19.9,
+        "ask": 20.9,
+        "iv": 15.9614,
+        "delta": 0.6325,
+        "gamma": 0.0131,
+        "vega": 0.8706,
+        "theta": -0.2035
+      },
+      "put": {
+        "oi": 1817.0,
+        "vol": 312.0,
+        "last": 6.1,
+        "bid": 6.0,
+        "ask": 6.1,
+        "iv": 10.9729,
+        "delta": -0.3649,
+        "gamma": 0.0131,
+        "vega": 0.8706,
+        "theta": -0.3051
+      }
+    },
+    {
+      "strike": 990.0,
+      "call": {
+        "oi": 945.0,
+        "vol": 229.0,
+        "last": 13.9,
+        "bid": 13.5,
+        "ask": 14.5,
+        "iv": 15.4085,
+        "delta": 0.4951,
+        "gamma": 0.0139,
+        "vega": 0.9233,
+        "theta": -0.2338
+      },
+      "put": {
+        "oi": 1240.0,
+        "vol": 228.0,
+        "last": 9.4,
+        "bid": 9.4,
+        "ask": 10.0,
+        "iv": 9.8102,
+        "delta": -0.5023,
+        "gamma": 0.0139,
+        "vega": 0.9233,
+        "theta": -0.3351
+      }
+    },
+    {
+      "strike": 1000.0,
+      "call": {
+        "oi": 1723.0,
+        "vol": 787.0,
+        "last": 8.5,
+        "bid": 8.5,
+        "ask": 8.6,
+        "iv": 14.165,
+        "delta": 0.3594,
+        "gamma": 0.0131,
+        "vega": 0.8662,
+        "theta": -0.2301
+      },
+      "put": {
+        "oi": 2263.0,
+        "vol": 373.0,
+        "last": 14.1,
+        "bid": 14.0,
+        "ask": 14.5,
+        "iv": 8.1963,
+        "delta": -0.638,
+        "gamma": 0.0131,
+        "vega": 0.8662,
+        "theta": -0.3312
+      }
+    },
+    {
+      "strike": 1010.0,
+      "call": {
+        "oi": 1341.0,
+        "vol": 288.0,
+        "last": 4.9,
+        "bid": 4.7,
+        "ask": 4.9,
+        "iv": 13.5398,
+        "delta": 0.2406,
+        "gamma": 0.0109,
+        "vega": 0.7215,
+        "theta": -0.1977
+      },
+      "put": {
+        "oi": 851.0,
+        "vol": 71.0,
+        "last": 21.0,
+        "bid": 20.0,
+        "ask": 21.0,
+        "iv": 5.6762,
+        "delta": -0.7568,
+        "gamma": 0.0109,
+        "vega": 0.7215,
+        "theta": -0.2985
+      }
+    },
+    {
+      "strike": 1020.0,
+      "call": {
+        "oi": 1652.0,
+        "vol": 85.0,
+        "last": 2.5,
+        "bid": 2.5,
+        "ask": 2.7,
+        "iv": 12.9476,
+        "delta": 0.1479,
+        "gamma": 0.0081,
+        "vega": 0.5354,
+        "theta": -0.1499
+      },
+      "put": {
+        "oi": 1154.0,
+        "vol": 13.0,
+        "last": 31.0,
+        "bid": 27.4,
+        "ask": 28.9,
+        "iv": 7.7501,
+        "delta": -0.8496,
+        "gamma": 0.0081,
+        "vega": 0.5354,
+        "theta": -0.2503
+      }
+    },
+    {
+      "strike": 1030.0,
+      "call": {
+        "oi": 2037.0,
+        "vol": 235.0,
+        "last": 1.4,
+        "bid": 1.3,
+        "ask": 1.5,
+        "iv": 13.1806,
+        "delta": 0.0832,
+        "gamma": 0.0054,
+        "vega": 0.3552,
+        "theta": -0.1009
+      },
+      "put": {
+        "oi": 942.0,
+        "vol": null,
+        "last": null,
+        "bid": 36.0,
+        "ask": 37.5,
+        "iv": 10.9881,
+        "delta": -0.9142,
+        "gamma": 0.0054,
+        "vega": 0.3552,
+        "theta": -0.2011
+      }
+    },
+    {
+      "strike": 1040.0,
+      "call": {
+        "oi": 1440.0,
+        "vol": 54.0,
+        "last": 0.8,
+        "bid": 0.7,
+        "ask": 0.8,
+        "iv": 13.5757,
+        "delta": 0.0429,
+        "gamma": 0.0032,
+        "vega": 0.2114,
+        "theta": -0.0607
+      },
+      "put": {
+        "oi": 797.0,
+        "vol": 6.0,
+        "last": 47.0,
+        "bid": 43.7,
+        "ask": 49.2,
+        "iv": 13.4257,
+        "delta": -0.9546,
+        "gamma": 0.0032,
+        "vega": 0.2114,
+        "theta": -0.1607
+      }
+    },
+    {
+      "strike": 1050.0,
+      "call": {
+        "oi": 2419.0,
+        "vol": 57.0,
+        "last": 0.5,
+        "bid": 0.4,
+        "ask": 0.5,
+        "iv": 14.2261,
+        "delta": 0.0202,
+        "gamma": 0.0017,
+        "vega": 0.1132,
+        "theta": -0.0328
+      },
+      "put": {
+        "oi": 689.0,
+        "vol": 4.0,
+        "last": 55.0,
+        "bid": 53.6,
+        "ask": 59.0,
+        "iv": 15.0763,
+        "delta": -0.9772,
+        "gamma": 0.0017,
+        "vega": 0.1132,
+        "theta": -0.1325
+      }
+    },
+    {
+      "strike": 1060.0,
+      "call": {
+        "oi": 1600.0,
+        "vol": 5.0,
+        "last": 0.4,
+        "bid": 0.2,
+        "ask": 0.4,
+        "iv": 15.4436,
+        "delta": 0.0087,
+        "gamma": 0.0008,
+        "vega": 0.0547,
+        "theta": -0.016
+      },
+      "put": {
+        "oi": 292.0,
+        "vol": null,
+        "last": null,
+        "bid": 64.7,
+        "ask": 68.5,
+        "iv": 12.0685,
+        "delta": -0.9887,
+        "gamma": 0.0008,
+        "vega": 0.0547,
+        "theta": -0.1153
+      }
+    },
+    {
+      "strike": 1070.0,
+      "call": {
+        "oi": 1697.0,
+        "vol": 6.0,
+        "last": 0.5,
+        "bid": 0.2,
+        "ask": 0.5,
+        "iv": 17.8173,
+        "delta": 0.0034,
+        "gamma": 0.0004,
+        "vega": 0.0239,
+        "theta": -0.007
+      },
+      "put": {
+        "oi": 278.0,
+        "vol": null,
+        "last": null,
+        "bid": 73.2,
+        "ask": 78.7,
+        "iv": 17.4303,
+        "delta": -0.994,
+        "gamma": 0.0004,
+        "vega": 0.0239,
+        "theta": -0.1061
+      }
+    },
+    {
+      "strike": 1080.0,
+      "call": {
+        "oi": 1884.0,
+        "vol": null,
+        "last": null,
+        "bid": 0.2,
+        "ask": 0.5,
+        "iv": 15.5583,
+        "delta": 0.0012,
+        "gamma": 0.0001,
+        "vega": 0.0095,
+        "theta": -0.0028
+      },
+      "put": {
+        "oi": 312.0,
+        "vol": null,
+        "last": null,
+        "bid": 84.7,
+        "ask": 87.8,
+        "iv": 20.8977,
+        "delta": -0.9962,
+        "gamma": 0.0001,
+        "vega": 0.0095,
+        "theta": -0.1016
+      }
+    },
+    {
+      "strike": 1090.0,
+      "call": {
+        "oi": 1367.0,
+        "vol": 2.0,
+        "last": 0.2,
+        "bid": 0.2,
+        "ask": 0.4,
+        "iv": 18.5356,
+        "delta": 0.0004,
+        "gamma": 0.0001,
+        "vega": 0.0034,
+        "theta": -0.001
+      },
+      "put": {
+        "oi": 222.0,
+        "vol": null,
+        "last": null,
+        "bid": 94.6,
+        "ask": 97.7,
+        "iv": 22.2908,
+        "delta": -0.997,
+        "gamma": 0.0001,
+        "vega": 0.0034,
+        "theta": -0.0996
+      }
+    },
+    {
+      "strike": 1100.0,
+      "call": {
+        "oi": 2781.0,
+        "vol": 23.0,
+        "last": 0.1,
+        "bid": 0.1,
+        "ask": 0.3,
+        "iv": 18.3746,
+        "delta": 0.0001,
+        "gamma": null,
+        "vega": 0.0011,
+        "theta": -0.0003
+      },
+      "put": {
+        "oi": 87.0,
+        "vol": null,
+        "last": null,
+        "bid": 104.1,
+        "ask": 108.4,
+        "iv": 24.6802,
+        "delta": -0.9973,
+        "gamma": 0.0015,
+        "vega": 0.0011,
+        "theta": -0.0986
+      }
+    },
+    {
+      "strike": 1110.0,
+      "call": {
+        "oi": 932.0,
+        "vol": null,
+        "last": null,
+        "bid": null,
+        "ask": 0.2,
+        "iv": 19.744,
+        "delta": null,
+        "gamma": null,
+        "vega": 0.0003,
+        "theta": -0.0001
+      },
+      "put": {
+        "oi": 112.0,
+        "vol": null,
+        "last": null,
+        "bid": 113.5,
+        "ask": 118.0,
+        "iv": 23.0737,
+        "delta": -0.9974,
+        "gamma": 0.0009,
+        "vega": 0.0003,
+        "theta": -0.0981
+      }
+    },
+    {
+      "strike": 1120.0,
+      "call": {
+        "oi": 429.0,
+        "vol": null,
+        "last": null,
+        "bid": null,
+        "ask": 0.2,
+        "iv": 21.0911,
+        "delta": null,
+        "gamma": null,
+        "vega": 0.0001,
+        "theta": null
+      },
+      "put": {
+        "oi": 21.0,
+        "vol": null,
+        "last": null,
+        "bid": 123.8,
+        "ask": 127.7,
+        "iv": 15.0681,
+        "delta": -0.9974,
+        "gamma": null,
+        "vega": 0.0001,
+        "theta": -0.0978
+      }
+    },
+    {
+      "strike": 1130.0,
+      "call": {
+        "oi": 373.0,
+        "vol": null,
+        "last": null,
+        "bid": null,
+        "ask": 0.2,
+        "iv": 22.4143,
+        "delta": null,
+        "gamma": null,
+        "vega": null,
+        "theta": null
+      },
+      "put": {
+        "oi": null,
+        "vol": null,
+        "last": null,
+        "bid": 2.0,
+        "ask": null,
+        "iv": 17.643,
+        "delta": -0.9974,
+        "gamma": null,
+        "vega": null,
+        "theta": -0.0975
+      }
+    },
+    {
+      "strike": 1140.0,
+      "call": {
+        "oi": 220.0,
+        "vol": null,
+        "last": null,
+        "bid": null,
+        "ask": 0.2,
+        "iv": 23.7197,
+        "delta": null,
+        "gamma": null,
+        "vega": null,
+        "theta": null
+      },
+      "put": {
+        "oi": null,
+        "vol": null,
+        "last": null,
+        "bid": 2.0,
+        "ask": null,
+        "iv": 19.5384,
+        "delta": -0.9974,
+        "gamma": null,
+        "vega": null,
+        "theta": -0.0972
+      }
+    },
+    {
+      "strike": 1150.0,
+      "call": {
+        "oi": 1554.0,
+        "vol": null,
+        "last": null,
+        "bid": null,
+        "ask": 0.2,
+        "iv": 25.0041,
+        "delta": null,
+        "gamma": null,
+        "vega": null,
+        "theta": null
+      },
+      "put": {
+        "oi": null,
+        "vol": null,
+        "last": null,
+        "bid": 2.0,
+        "ask": null,
+        "iv": 21.2431,
+        "delta": -0.9974,
+        "gamma": null,
+        "vega": null,
+        "theta": -0.0969
+      }
+    }
+  ]
+}
