@@ -34,8 +34,23 @@ async () => {
   const t = document.querySelector('table');
   const allRows = t ? [...t.rows].map(r => [...r.cells].map(c => c.innerText.trim().replace(/\s+/g,' '))) : [];
   const rows = allRows.filter(r => r.length >= 23 && /^S50[HMUZ]\d{2}C/.test(r[0]||''));
-  const fut = await (await fetch('/api/set/tfex/instrument/SET50_FC/overview',{headers:{accept:'application/json'}})).json();
-  const sl  = await (await fetch('/api/set/tfex/series/list',{headers:{accept:'application/json'}})).json();
+  // TFEX's API occasionally answers with an HTML page (run 52847399161,
+  // 2026-12-30). Retry with backoff and fail with the status and a snippet,
+  // instead of letting .json() throw "Unexpected token '<'".
+  const getJson = async (url) => {
+    let last = '';
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      const r = await fetch(url, {headers:{accept:'application/json'}, cache:'no-store'});
+      const ct = r.headers.get('content-type') || '';
+      const body = await r.text();
+      if (r.ok && ct.includes('json')) return JSON.parse(body);
+      last = `HTTP ${r.status} ${ct || 'no content-type'}: ${body.slice(0, 120).replace(/\s+/g, ' ')}`;
+      if (attempt < 3) await new Promise(res => setTimeout(res, 3000 * attempt));
+    }
+    throw new Error(`TFEX API ${url} did not return JSON after 3 attempts (${last})`);
+  };
+  const fut = await getJson('/api/set/tfex/instrument/SET50_FC/overview');
+  const sl  = await getJson('/api/set/tfex/series/list');
   const quarterly = (sl.series||[]).filter(s => QRE.test(s.symbol||'') && s.underlying==='SET50' && s.strikePrice==null)
     .map(s => ({symbol:s.symbol, contractMonth:s.contractMonth, lastTradingDate:s.lastTradingDate, underlying:s.underlying, strikePrice:s.strikePrice}));
   const futures = (fut.series||[]).map(s => ({symbol:s.symbol, last:s.last, change:s.change}));
